@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia de Descarte de REEE — Barreiras - BA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Cabeçalho Principal -->
+  <header class="bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-900 text-white shadow-lg">
+    <div class="max-w-4xl mx-auto px-4 py-10 sm:py-12">
+      <div class="inline-flex items-center gap-2 bg-emerald-700/60 border border-emerald-500/40 text-emerald-100 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+        <span>♻️ Educação Ambiental • CETEP Barreiras</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+        Lixo Eletrônico <span class="text-amber-300">não é lixo comum!</span>
+      </h1>
+      <p class="mt-3 text-emerald-100 text-base sm:text-lg max-w-2xl leading-relaxed">
+        Guia digital de descarte consciente de Resíduos de Equipamentos Eletroeletrônicos (REEE) em <strong>Barreiras – BA</strong>. Saiba o que reciclar, como proteger seus dados e onde entregar.
+      </p>
+
+      <!-- Dados da Pesquisa -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-extrabold text-amber-300">86,5%</div>
+          <p class="text-xs sm:text-sm text-emerald-50 mt-1">
+            dos moradores entrevistados em Barreiras guardam aparelhos sem uso em casa (<strong>"efeito gaveta"</strong>).
+          </p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-4">
+          <div class="text-2xl sm:text-3xl font-extrabold text-amber-300">86,1%</div>
+          <p class="text-xs sm:text-sm text-emerald-50 mt-1">
+            desconhecem a localização dos pontos de entrega voluntária no município.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-8 space-y-10">
+
+    <!-- Seção 1: Onde Entregar em Barreiras -->
+    <section id="pontos" class="space-y-4">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="text-2xl font-bold text-emerald-900 flex items-center gap-2">
+          <span>📍</span> Onde Entregar em Barreiras – BA
+        </h2>
+        <p class="text-sm text-slate-600 mt-1">
+          Leve seus equipamentos em desuso a um dos pontos de recebimento abaixo. Toque em <strong>Copiar Endereço</strong> para colar no seu aplicativo de rotas.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Ponto 1 -->
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-2">
+              Centro de Triagem
+            </span>
+            <h3 class="text-lg font-bold text-slate-900">Associação de Catadores Nova Esperança</h3>
+            <p class="text-sm text-slate-600 mt-1">Recebimento para triagem e manufatura reversa.</p>
+            <p class="text-sm font-medium text-slate-800 mt-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
+              Rua 26 de Maio, 568 — Centro, Barreiras - BA, CEP 47800-145
+            </p>
+          </div>
+          <button onclick="copiarEndereco('Rua 26 de Maio, 568 - Centro, Barreiras - BA, CEP 47800-145', this)"
+            class="mt-4 w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+            📋 Copiar Endereço
+          </button>
+        </div>
+
+        <!-- Ponto 2 -->
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-sky-100 text-sky-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-2">
+              Coleta Seletiva Municipal
+            </span>
+            <h3 class="text-lg font-bold text-slate-900">Programa Recicla Mais Barreiras</h3>
+            <p class="text-sm text-slate-600 mt-1">Pontos parceiros da coleta seletiva municipal.</p>
+            <p class="text-sm font-medium text-slate-800 mt-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
+              Ginásio de Esportes Baltazarino Araújo Andrade, Av. Aylon Macêdo, nº 611
+            </p>
+          </div>
+          <button onclick="copiarEndereco('Ginásio de Esportes Baltazarino Araújo Andrade, Av. Aylon Macêdo, 611, Barreiras - BA', this)"
+            class="mt-4 w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+            📋 Copiar Endereço
+          </button>
+        </div>
+
+        <!-- Ponto 3 -->
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-2">
+              Reuso e Destinação Social
+            </span>
+            <h3 class="text-lg font-bold text-slate-900">APAE Barreiras</h3>
+            <p class="text-sm text-slate-600 mt-1">Recebimento de equipamentos para reuso e destinação ambientalmente adequada.</p>
+            <p class="text-sm font-medium text-slate-800 mt-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
+              Rua da APAE, nº 361, no bairro Barreirinhas, CEP 47810-590
+            </p>
+          </div>
+          <button onclick="copiarEndereco('Rua da APAE, 361, Barreirinhas, Barreiras - BA, CEP 47810-590', this)"
+            class="mt-4 w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+            📋 Copiar Endereço
+          </button>
+        </div>
+
+        <!-- Ponto 4 -->
+        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-0.5 rounded-full mb-2">
+              Logística Reversa no Comércio
+            </span>
+            <h3 class="text-lg font-bold text-slate-900">Lojas de Telefonia e Eletrônicos</h3>
+            <p class="text-sm text-slate-600 mt-1">
+              Urnas coletoras de celulares, pilhas, baterias e pequenos acessórios disponíveis em estabelecimentos comerciais de Barreiras.
+            </p>
+          </div>
+          <div class="mt-4 bg-emerald-50 border-l-4 border-emerald-600 p-3 rounded-r-lg">
+            <p class="text-xs font-bold text-emerald-900">🏫 AÇÃO NO CETEP</p>
+            <p class="text-xs text-emerald-800 mt-0.5">
+              Procure também os pontos de coleta temporários organizados durante as campanhas educativas no CETEP!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 2: Busca Interativa - O Que Pode Ser Entregue -->
+    <section id="itens" class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+      <div>
+        <h2 class="text-2xl font-bold text-emerald-900 flex items-center gap-2">
+          <span>🔍</span> O Que Pode Ser Entregue?
+        </h2>
+        <p class="text-sm text-slate-600 mt-1">
+          Pesquise o nome do aparelho ou filtre por categoria para saber se ele é aceito nos pontos de REEE.
+        </p>
+      </div>
+
+      <!-- Barra de Busca e Filtros -->
+      <div class="flex flex-col sm:flex-row gap-3">
+        <input type="text" id="buscaItem" onkeyup="filtrarItens()"
+          placeholder="Digite um item (ex.: celular, pilha, notebook, lâmpada)..."
+          class="flex-1 rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        <select id="filtroCategoria" onchange="filtrarItens()"
+          class="rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600">
+          <option value="todos">Todas as categorias</option>
+          <option value="telefonia">📱 Telefonia e Acessórios</option>
+          <option value="informatica">💻 Informática</option>
+          <option value="eletro">🔌 Pequenos Eletrodomésticos</option>
+          <option value="audio">📺 Áudio, Vídeo e Pilhas</option>
+          <option value="nao">🚫 Não misturar (Descarte especial)</option>
+        </select>
+      </div>
+
+      <!-- Lista de Itens -->
+      <div id="listaItens" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+    </section>
+
+    <!-- Seção 3: Checklist Interativo de Sanitização de Dados -->
+    <section id="dados" class="bg-sky-950 text-white rounded-2xl p-6 shadow-md space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold flex items-center gap-2">
+            <span>🔒</span> Antes de Descartar: Proteja Seus Dados!
+          </h2>
+          <p class="text-sm text-sky-200 mt-1">
+            Marque os passos abaixo antes de entregar celulares, notebooks ou HDs:
+          </p>
+        </div>
+        <div class="text-sm font-bold bg-sky-800 px-3 py-1.5 rounded-lg self-start">
+          Progresso: <span id="progressoTexto">0/4</span>
+        </div>
+      </div>
+
+      <div class="w-full bg-sky-900 rounded-full h-2.5 overflow-hidden">
+        <div id="barraProgresso" class="bg-emerald-400 h-2.5 transition-all duration-300" style="width: 0%"></div>
+      </div>
+
+      <div class="space-y-2.5 pt-1">
+        <label class="flex items-start gap-3 bg-sky-900/70 hover:bg-sky-900 p-3.5 rounded-xl cursor-pointer transition">
+          <input type="checkbox" class="check-dado mt-1 h-4 w-4 accent-emerald-400" onchange="atualizarProgresso()" />
+          <span class="text-sm"><strong>1. Faça backup:</strong> Salve suas fotos, vídeos e contatos na nuvem ou em outro aparelho seguro.</span>
+        </label>
+        <label class="flex items-start gap-3 bg-sky-900/70 hover:bg-sky-900 p-3.5 rounded-xl cursor-pointer transition">
+          <input type="checkbox" class="check-dado mt-1 h-4 w-4 accent-emerald-400" onchange="atualizarProgresso()" />
+          <span class="text-sm"><strong>2. Desconecte suas contas:</strong> Remova contas Google, Apple ID, redes sociais e aplicativos bancários.</span>
+        </label>
+        <label class="flex items-start gap-3 bg-sky-900/70 hover:bg-sky-900 p-3.5 rounded-xl cursor-pointer transition">
+          <input type="checkbox" class="check-dado mt-1 h-4 w-4 accent-emerald-400" onchange="atualizarProgresso()" />
+          <span class="text-sm"><strong>3. Restaure de fábrica:</strong> Vá em <em>Configurações &gt; Sistema &gt; Redefinir</em> para apagar todos os arquivos.</span>
+        </label>
+        <label class="flex items-start gap-3 bg-sky-900/70 hover:bg-sky-900 p-3.5 rounded-xl cursor-pointer transition">
+          <input type="checkbox" class="check-dado mt-1 h-4 w-4 accent-emerald-400" onchange="atualizarProgresso()" />
+          <span class="text-sm"><strong>4. Retire chips e cartões:</strong> Remova o chip da operadora (SIM) e o cartão de memória (MicroSD).</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Seção 4: Por que reciclar & Legislação -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="bg-red-50 border border-red-200 rounded-2xl p-5 space-y-2">
+        <h3 class="text-lg font-bold text-red-900">⚠️ Por que não jogar no lixo comum?</h3>
+        <ul class="text-sm text-red-950 space-y-2 list-disc pl-5">
+          <li><strong>Contaminação Ambiental:</strong> Metais pesados (chumbo, mercúrio, cádmio) contaminam o solo e os lençóis freáticos, como o <strong>Aquífero Urucuia</strong>.</li>
+          <li><strong>Saúde Pública:</strong> Substâncias tóxicas causam riscos neurológicos, renais e respiratórios.</li>
+          <li><strong>Desperdício:</strong> Placas contêm ouro, cobre, prata e alumínio reaproveitáveis.</li>
+        </ul>
+      </div>
+
+      <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 space-y-2">
+        <h3 class="text-lg font-bold text-emerald-900">⚖️ Benefícios e Legislação (PNRS)</h3>
+        <ul class="text-sm text-emerald-950 space-y-2 list-disc pl-5">
+          <li><strong>Lei nº 12.305/2010:</strong> Estabelece a Logística Reversa obrigatória para eletroeletrônicos pós-consumo.</li>
+          <li><strong>Inclusão Social:</strong> Fortalece o trabalho e a renda de catadores e cooperativas locais.</li>
+          <li><strong>Economia Circular:</strong> Reduz a extração de novos minérios da natureza.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 text-center text-xs py-6 px-4 mt-8">
+    <p class="font-semibold text-slate-200">Centro Territorial de Educação Profissional (CETEP) • Barreiras – Bahia</p>
+    <p class="mt-1">Projeto de Educação Ambiental e Gestão de Resíduos de Equipamentos Eletroeletrônicos (REEE) • 2026</p>
+  </footer>
+
+  <script>
+    const itensREEE = [
+      { nome: "Celulares, smartphones e tablets", cat: "telefonia", aceito: true, desc: "Aceito em todos os pontos de coleta e urnas de lojas." },
+      { nome: "Carregadores, cabos USB e fones de ouvido", cat: "telefonia", aceito: true, desc: "Aceito para triagem e recuperação de cobre e plásticos." },
+      { nome: "Notebooks, CPUs e monitores", cat: "informatica", aceito: true, desc: "Aceito na Associação Nova Esperança, Recicla Mais e APAE." },
+      { nome: "Teclados, mouses, roteadores, impressoras e HDs", cat: "informatica", aceito: true, desc: "Aceito nos pontos de entrega de REEE." },
+      { nome: "Liquidificadores, ferros de passar e secadores", cat: "eletro", aceito: true, desc: "Pequenos eletrodomésticos são aceitos para desmontagem." },
+      { nome: "Batedeiras, torradeiras e cafeteiras", cat: "eletro", aceito: true, desc: "Aceito nos pontos de coleta de eletrônicos." },
+      { nome: "Televisores, controles remotos, rádios e DVDs", cat: "audio", aceito: true, desc: "Aceito para destinação ambientalmente adequada." },
+      { nome: "Pilhas e baterias portáteis", cat: "audio", aceito: true, desc: "Entregue em urnas coletoras ou pontos específicos sem violar o invólucro." },
+      { nome: "Lâmpadas fluorescentes e toners de impressora", cat: "nao", aceito: false, desc: "Não misture! Exigem logística reversa específica em lojas do setor." },
+      { nome: "Resíduos hospitalares ou baterias estouradas/vazando", cat: "nao", aceito: false, desc: "Não misture com eletrônicos comuns; requerem manejo especial." }
+    ];
+
+    function filtrarItens() {
+      const termo = document.getElementById("buscaItem").value.toLowerCase();
+      const cat = document.getElementById("filtroCategoria").value;
+      const container = document.getElementById("listaItens");
+      container.innerHTML = "";
+
+      const filtrados = itensREEE.filter(item => {
+        const matchTexto = item.nome.toLowerCase().includes(termo) || item.desc.toLowerCase().includes(termo);
+        const matchCat = (cat === "todos") || (item.cat === cat);
+        return matchTexto && matchCat;
+      });
+
+      if (filtrados.length === 0) {
+        container.innerHTML = `<p class="text-sm text-slate-500 col-span-2">Nenhum item encontrado para "${termo}".</p>`;
+        return;
+      }
+
+      filtrados.forEach(item => {
+        const badge = item.aceito
+          ? `<span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">✅ Pode entregar</span>`
+          : `<span class="text-xs font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded">🚫 Não misturar</span>`;
+        const borda = item.aceito ? "border-slate-200 bg-slate-50" : "border-amber-200 bg-amber-50/50";
+
+        container.innerHTML += `
+          <div class="rounded-xl border ${borda} p-3.5 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="font-bold text-sm text-slate-900">${item.nome}</h4>
+              ${badge}
+            </div>
+            <p class="text-xs text-slate-600">${item.desc}</p>
+          </div>
+        `;
+      });
+    }
+
+    function copiarEndereco(texto, btn) {
+      navigator.clipboard.writeText(texto).then(() => {
+        const original = btn.innerText;
+        btn.innerText = "✅ Endereço copiado!";
+        btn.classList.remove("bg-emerald-700", "hover:bg-emerald-800");
+        btn.classList.add("bg-slate-800");
+        setTimeout(() => {
+          btn.innerText = original;
+          btn.classList.add("bg-emerald-700", "hover:bg-emerald-800");
+          btn.classList.remove("bg-slate-800");
+        }, 2000);
+      });
+    }
+
+    function atualizarProgresso() {
+      const checks = document.querySelectorAll(".check-dado");
+      const marcados = Array.from(checks).filter(c => c.checked).length;
+      const pct = (marcados / checks.length) * 100;
+      document.getElementById("progressoTexto").innerText = `${marcados}/${checks.length}`;
+      document.getElementById("barraProgresso").style.width = `${pct}%`;
+    }
+
+    filtrarItens();
+  </script>
+</body>
+</html>
